@@ -1,1 +1,1 @@
-# reward-shib-mini-app
+# reward-shib-mini-app admin
